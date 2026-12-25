@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="400" height="140" role="img" aria-label="Abstract artwork for Smart Eye-Care Companion"><style>.look{animation:look 8s ease-in-out infinite}
+.trace{stroke-dasharray:240;animation:trace 8s ease-in-out infinite}
+.pulse{animation:pulse 4s ease-in-out infinite}
+.wave{animation:wave 6s ease-in-out infinite}
+.ring{animation:spin 16s linear infinite;transform-box:view-box;transform-origin:200px 70px}
+.bar{transform-box:fill-box;transform-origin:center;animation:bar 3.2s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes look{0%,20%,100%{transform:translateX(0)}35%,50%{transform:translateX(-10px)}65%,80%{transform:translateX(10px)}}
+@keyframes trace{0%{stroke-dashoffset:240}35%,100%{stroke-dashoffset:0}}
+@keyframes pulse{50%{opacity:.45}}
+@keyframes wave{50%{transform:translateX(14px)}}
+@keyframes bar{50%{transform:scaleY(.6)}}
+@media (prefers-reduced-motion: reduce){.look,.trace,.pulse,.wave,.ring,.bar{animation:none}}</style><rect width="400" height="140" fill="#F6C9D4"/><path d="M110 70Q200 0 290 70Q200 140 110 70Z" fill="#FFFFFF" stroke="#161216" stroke-width="4"></path><g class="look"><circle cx="200" cy="70" r="30" fill="#8E5C72"></circle><circle cx="200" cy="70" r="13" fill="#161216"></circle><circle cx="210" cy="60" r="6" fill="#FFFFFF"></circle></g></svg>

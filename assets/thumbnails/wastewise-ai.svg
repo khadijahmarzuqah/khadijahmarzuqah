@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="400" height="140" role="img" aria-label="Abstract artwork for WasteWise AI"><style>.look{animation:look 8s ease-in-out infinite}
+.trace{stroke-dasharray:240;animation:trace 8s ease-in-out infinite}
+.pulse{animation:pulse 4s ease-in-out infinite}
+.wave{animation:wave 6s ease-in-out infinite}
+.ring{animation:spin 16s linear infinite;transform-box:view-box;transform-origin:200px 70px}
+.bar{transform-box:fill-box;transform-origin:center;animation:bar 3.2s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes look{0%,20%,100%{transform:translateX(0)}35%,50%{transform:translateX(-10px)}65%,80%{transform:translateX(10px)}}
+@keyframes trace{0%{stroke-dashoffset:240}35%,100%{stroke-dashoffset:0}}
+@keyframes pulse{50%{opacity:.45}}
+@keyframes wave{50%{transform:translateX(14px)}}
+@keyframes bar{50%{transform:scaleY(.6)}}
+@media (prefers-reduced-motion: reduce){.look,.trace,.pulse,.wave,.ring,.bar{animation:none}}</style><rect width="400" height="140" fill="#161216"/><g fill="#F6C9D4"><rect x="110" y="80" width="34" height="40"></rect><rect x="156" y="60" width="34" height="60"></rect><rect x="202" y="72" width="34" height="48" fill="#8E5C72"></rect><rect x="248" y="34" width="34" height="86"></rect></g><path class="trace" d="M100 66L173 40L219 52L296 16" stroke="#FFFFFF" stroke-width="4" fill="none"></path><circle class="pulse" cx="296" cy="16" r="7" fill="#FFFFFF"></circle></svg>
